@@ -1,70 +1,65 @@
-# Getting Started with Create React App
+# Organisational App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+[English](#english) | [Italiano](#italiano)
 
-## Available Scripts
+## English
 
-In the project directory, you can run:
+A React learning project for organizing collaborators into teams. It uses forms and reusable components to display people by team and experiment with interactive state management.
 
-### `npm start`
+### Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Create teams with a name and a color.
+- Add collaborators with a name, role, photo URL and team.
+- Display collaborators in team sections and change the color of a displayed team.
+- UI controls for marking collaborators as favorites and removing them; see the limitation below for newly added entries.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Technology
 
-### `npm test`
+React 18, JavaScript, CSS, Create React App, React Icons and UUID. Application state is held in React; no backend or persistent storage is configured.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Run locally
 
-### `npm run build`
+~~~sh
+npm ci
+npm start
+~~~
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Open `http://localhost:3000/`. Use `npm run build` to create a production build.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Current limitations
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Teams, collaborators and other changes are lost on page reload.
+- New collaborators are added without an ID. Since removal and favorites use IDs, those actions can affect multiple newly added collaborators at once.
+- Teams only appear when they contain at least one collaborator.
+- The default test in `src/App.test.js` still expects the original Create React App text and needs updating. Build and tests were not run during this documentation review.
 
-### `npm run eject`
+## Italiano
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Progetto React di apprendimento per organizzare collaboratori in team. Utilizza moduli e componenti riutilizzabili per mostrare le persone per squadra e sperimentare la gestione interattiva dello stato.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Funzionalità
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- Creazione di team con nome e colore.
+- Inserimento di collaboratori con nome, ruolo, URL della foto e team.
+- Visualizzazione dei collaboratori per team e modifica del colore di un team visualizzato.
+- Controlli per contrassegnare i collaboratori come preferiti e rimuoverli; per i nuovi inserimenti vedi la limitazione seguente.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Tecnologie
 
-## Learn More
+React 18, JavaScript, CSS, Create React App, React Icons e UUID. Lo stato è gestito in React; non sono configurati backend o archiviazione persistente.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Avvio locale
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+~~~sh
+npm ci
+npm start
+~~~
 
-### Code Splitting
+Apri `http://localhost:3000/`. Usa `npm run build` per creare una build di produzione.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Limitazioni attuali
 
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Team, collaboratori e altre modifiche vengono persi quando la pagina viene ricaricata.
+- I nuovi collaboratori vengono aggiunti senza ID. Poiché rimozione e preferiti usano gli ID, queste azioni possono coinvolgere più collaboratori appena aggiunti contemporaneamente.
+- I team vengono mostrati solo se contengono almeno un collaboratore.
+- Il test predefinito in `src/App.test.js` cerca ancora il testo originale di Create React App e deve essere aggiornato. Build e test non sono stati eseguiti durante questa revisione della documentazione.
